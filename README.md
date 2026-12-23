@@ -1,4 +1,4 @@
-# Sobachniki
+# Dogwalking
 
 A mobile app for dog owners: plan walks together, find people and groups in your city, and keep a diary of your dog's walks and health. One codebase for iPhone and Android, in Russian and English.
 
